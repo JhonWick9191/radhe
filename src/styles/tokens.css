@@ -1,0 +1,96 @@
+:root {
+  /* Brand Colors */
+  --color-green: #005e26;
+  --color-green-dark: #00461c;
+  --color-green-soft: #edf4ee;
+  --color-gold: #de9619;
+  --color-gold-dark: #b97a0d;
+  --color-gold-soft: #fbf3e2;
+
+  /* Surface & Neutrals */
+  --color-bg-warm: #faf8f2;
+  --color-bg-cream: #f4efe2;
+  --color-bg-white: #ffffff;
+  --color-bg-ivory: #fcfbf7;
+  --color-text-primary: #1f241f;
+  --color-text-secondary: #434a43;
+  --color-text-muted: #626962;
+  --color-border-subtle: #ded7c6;
+  --color-border-strong: #c8beaa;
+
+  /* Typography Families */
+  --font-heading: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-body: 'Lato', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-hindi: 'Noto Sans Devanagari', 'Lato', sans-serif;
+
+  /* Typography Scale - Mobile Default (320px - 767px) */
+  --fs-hero: 34px;
+  --fs-h2: 28px;
+  --fs-h3-sub: 21px;
+  --fs-card: 20px;
+  --fs-body: 15.5px;
+  --fs-small: 13.5px;
+  --fs-button: 14.5px;
+
+  --lh-heading: 1.22;
+  --lh-body: 1.62;
+
+  /* Layout & Spacing */
+  --container-width: 95%;
+  --container-max: 1440px;
+  --gutter-x: 12px;
+  --section-space-y: 52px;
+  --card-padding: 24px;
+  --grid-gap: 20px;
+
+  /* Radii & Borders (Strict Rules: 0px on buttons, no box-shadow) */
+  --radius-button: 0px;
+  --radius-card: 2px;
+  --radius-image: 4px;
+
+  /* Transitions */
+  --transition-base: 0.28s ease;
+  --transition-slow: 0.45s ease;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --fs-hero: 48px;
+    --fs-h2: 36px;
+    --fs-h3-sub: 24px;
+    --fs-card: 21px;
+    --fs-body: 16.5px;
+    --fs-small: 14px;
+    --fs-button: 15px;
+
+    --gutter-x: 16px;
+    --section-space-y: 68px;
+    --card-padding: 30px;
+    --grid-gap: 24px;
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --fs-hero: 56px;
+    --fs-h2: 40px;
+    --fs-h3-sub: 26px;
+    --fs-card: 22px;
+    --fs-body: 17px;
+    --fs-small: 14px;
+    --fs-button: 15.5px;
+
+    --section-space-y: 80px;
+    --card-padding: 34px;
+    --grid-gap: 28px;
+  }
+}
+
+@media (min-width: 1366px) {
+  :root {
+    --fs-hero: 60px;
+    --fs-h2: 42px;
+    --fs-h3-sub: 27px;
+    --fs-card: 23px;
+  }
+}

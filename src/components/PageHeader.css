@@ -1,0 +1,20 @@
+.page-header-band {
+  background-color: var(--color-bg-cream);
+  border-bottom: 1.5px solid var(--color-border-subtle);
+  padding-block: 42px;
+}
+
+.page-header-title {
+  margin-bottom: 0;
+}
+
+.page-header-desc {
+  margin-top: 4px;
+  color: var(--color-text-secondary);
+}
+
+@media (min-width: 768px) {
+  .page-header-band {
+    padding-block: 56px;
+  }
+}

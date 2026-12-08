@@ -1,0 +1,16 @@
+.join-roles-header {
+  margin-bottom: 28px;
+}
+
+.join-form-card {
+  max-width: 920px;
+  margin-inline: auto;
+  padding: var(--card-padding);
+  background-color: var(--color-bg-white);
+  border: 1px solid var(--color-border-strong);
+  border-top: 4px solid var(--color-gold);
+}
+
+.join-reset-wrap {
+  margin-top: 16px;
+}

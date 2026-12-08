@@ -1,0 +1,78 @@
+.seva-cards-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--grid-gap);
+}
+
+@media (min-width: 768px) {
+  .seva-cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.seva-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: var(--color-bg-white);
+  border: 1px solid var(--color-border-subtle);
+  border-top: 3px solid var(--color-gold);
+  border-left: 3px solid transparent;
+  border-radius: var(--radius-card);
+  box-shadow: none;
+  transition:
+    border-color var(--transition-base),
+    background-color var(--transition-base);
+}
+
+.seva-card:hover {
+  border-color: var(--color-border-strong);
+  border-top-color: var(--color-gold);
+  border-left-color: var(--color-green);
+  background-color: var(--color-bg-ivory);
+}
+
+.seva-card-body {
+  padding: var(--card-padding);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  flex: 1;
+}
+
+.seva-card-label {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-gold-dark);
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--color-gold-soft);
+  margin-bottom: 12px;
+}
+
+.seva-card-title {
+  font-size: var(--fs-h3-sub);
+  margin-bottom: 0;
+  color: var(--color-green);
+}
+
+.seva-card-rule {
+  width: 44px;
+  height: 2px;
+  background-color: var(--color-gold);
+  margin-block: 14px 16px;
+  transition: width var(--transition-base);
+}
+
+.seva-card:hover .seva-card-rule {
+  width: 64px;
+}
+
+.seva-card-text {
+  color: var(--color-text-secondary);
+  line-height: var(--lh-body);
+  margin: 0;
+}
