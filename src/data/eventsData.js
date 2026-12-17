@@ -1,5 +1,3 @@
-import { POSTER_PLACEHOLDER_URL } from './images';
-
 export const EVENTS_LIST = [
   {
     id: 'weekly-ghat-prasad',
@@ -10,7 +8,7 @@ export const EVENTS_LIST = [
     description:
       'Volunteers gather before sunrise to cook fresh dal, roti, sabzi, and sweet halwa, carrying warm plates along the ghats and narrow lanes for sadhus, elders, and pilgrims.',
     howToJoin: 'Arrive at the Seva Kutir kitchen by 6:00 AM or join the distribution walk along the ghats.',
-    image: POSTER_PLACEHOLDER_URL,
+    image: 'https://pub-a6172406c2584d22816331e795468127.r2.dev/blogs/WhatsApp%20Image%202026-12-16%20at%209.11.11%20PM.jpeg',
     alt: 'Volunteers distributing morning prasad along Yamuna ghats in Vrindavan',
   },
   {
@@ -22,7 +20,7 @@ export const EVENTS_LIST = [
     description:
       'Throughout the holy month of Kartik, families light clay lamps at dusk, share warm milk and khichdi prasad, and welcome visiting pilgrims with open doors.',
     howToJoin: 'Bring earthen diyas or simply join the evening kirtan and prasad serving at sunset.',
-    image: POSTER_PLACEHOLDER_URL,
+    image: 'https://pub-a6172406c2584d22816331e795468127.r2.dev/blogs/WhatsApp%20Image%202026-12-16%20at%209.12.48%20PM.jpeg',
     alt: 'Clay lamps lit at dusk during Kartik month in Vrindavan',
   },
   {
@@ -34,7 +32,7 @@ export const EVENTS_LIST = [
     description:
       'Devotees contribute flour, seasonal vegetables, milk, and fruits as our community kitchen prepares a sacred Annakut feast shared freely with hundreds of elders, children, and visitors.',
     howToJoin: 'Contribute dry ingredients or join our kitchen and serving teams throughout the day.',
-    image: POSTER_PLACEHOLDER_URL,
+    image: 'https://pub-a6172406c2584d22816331e795468127.r2.dev/blogs/WhatsApp%20Image%202026-12-16%20at%209.15.04%20PM.jpeg',
     alt: 'Community kitchen preparing Govardhan Annakut prasad in Braj',
   },
   {
@@ -46,7 +44,7 @@ export const EVENTS_LIST = [
     description:
       'New shirts, stitched clothes, winter woollens, and school satchels are gifted directly to children and families before school openings and major festivals.',
     howToJoin: 'Volunteer in sorting garments by size and visiting neighbourhood families with care.',
-    image: POSTER_PLACEHOLDER_URL,
+    image: 'https://pub-a6172406c2584d22816331e795468127.r2.dev/blogs/WhatsApp%20Image%202026-12-16%20at%209.15.40%20PM.jpeg',
     alt: 'New shirts and clothes arranged for children in Vrindavan',
   },
   {
@@ -58,7 +56,7 @@ export const EVENTS_LIST = [
     description:
       'A full day of fasting seva, panchamrit preparation, floral decoration, and midnight prasad distribution for devotees walking through the illuminated lanes of Vrindavan.',
     howToJoin: 'Open to all visitors and families — no fee, only loving hands.',
-    image: POSTER_PLACEHOLDER_URL,
+    image: 'https://pub-a6172406c2584d22816331e795468127.r2.dev/images/1.jpeg',
     alt: 'Janmashtami prasad and floral courtyard preparation in Vrindavan',
   },
   {
@@ -70,7 +68,7 @@ export const EVENTS_LIST = [
     description:
       'Cauldrons of saffron and cardamom kheer are simmered with devotion, kept beneath the autumn full moon, and distributed at dawn to sadhus, elders, and neighbours.',
     howToJoin: 'Join the evening preparation and morning prasad distribution.',
-    image: POSTER_PLACEHOLDER_URL,
+    image: 'https://pub-a6172406c2584d22816331e795468127.r2.dev/images/3.jpeg',
     alt: 'Traditional Sharad Purnima kheer prasad prepared in Vrindavan',
   },
 ];
