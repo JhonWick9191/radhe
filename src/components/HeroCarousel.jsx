@@ -72,6 +72,23 @@ export default function HeroCarousel() {
         <div className="hero-scrim" />
       </div>
 
+      <button
+        type="button"
+        className="hero-nav-btn hero-nav-btn--prev"
+        onClick={goToPrev}
+        aria-label="Previous slide"
+      >
+        &lt;
+      </button>
+      <button
+        type="button"
+        className="hero-nav-btn hero-nav-btn--next"
+        onClick={goToNext}
+        aria-label="Next slide"
+      >
+        &gt;
+      </button>
+
       <div className="site-container hero-content-wrap">
         <div className="hero-content">
           <h1 className="hero-heading">{activeSlide.headline}</h1>

@@ -5,7 +5,7 @@ export const TRUST_LOGO_URL =
   'https://pub-b88455fc17c04e63a0f32324fc1620df.r2.dev/animations/WhatsApp%20Image%202026-12-07%20at%2010.00.55%20PM.jpeg';
 
 export const POSTER_PLACEHOLDER_URL =
-  'https://pub-b88455fc17c04e63a0f32324fc1620df.r2.dev/animations/WhatsApp%20Image%202026-12-07%20at%209.56.55%20PM.jpeg';
+  'https://pub-a6172406c2584d22816331e795468127.r2.dev/images/3.jpeg';
 
 export const HERO_SLIDES = [
   {
@@ -25,7 +25,7 @@ export const HERO_SLIDES = [
   },
   {
     id: 'slide-food',
-    image: POSTER_PLACEHOLDER_URL,
+    image: 'https://pub-a6172406c2584d22816331e795468127.r2.dev/blogs/WhatsApp%20Image%202026-12-16%20at%209.11.11%20PM.jpeg',
     alt: 'Daily Annadan and hot meals prepared with devotion for sadhus and elders',
     eyebrow: 'Annadan · Food Seva',
     headline: 'No One in the Lanes of Vrindavan Should Sleep Hungry',
@@ -40,7 +40,7 @@ export const HERO_SLIDES = [
   },
   {
     id: 'slide-clothes',
-    image: POSTER_PLACEHOLDER_URL,
+    image: 'https://pub-a6172406c2584d22816331e795468127.r2.dev/blogs/WhatsApp%20Image%202026-12-16%20at%209.12.19%20PM.jpeg',
     alt: 'New shirts and warm clothing shared with children and families in Braj',
     eyebrow: 'Vastra Seva · Dignity & Care',
     headline: 'Warm Clothing, Gentle Hands, and Dignity for Every Child',
@@ -81,20 +81,21 @@ export const GALLERY_IMAGES = [
   { id: 'gal-07', src: 'https://pub-a6172406c2584d22816331e795468127.r2.dev/blogs/WhatsApp%20Image%202026-12-16%20at%209.14.17%20PM.jpeg', alt: 'Elders sharing quiet conversations during weekly care visits', layout: 'standard', width: 600, height: 450 },
   { id: 'gal-08', src: 'https://pub-a6172406c2584d22816331e795468127.r2.dev/blogs/WhatsApp%20Image%202026-12-16%20at%209.15.04%20PM.jpeg', alt: 'Community courtyard cleaned and decorated for festival seva', layout: 'wide', width: 900, height: 480 },
   { id: 'gal-10', src: 'https://pub-a6172406c2584d22816331e795468127.r2.dev/blogs/WhatsApp%20Image%202026-12-16%20at%209.15.40%20PM.jpeg', alt: 'Moments of seva in Vrindavan', layout: 'standard', width: 600, height: 450 },
+  { id: 'gal-11', src: 'https://pub-a6172406c2584d22816331e795468127.r2.dev/images/1.jpeg', alt: 'Fresh satvik prasad cooked in the Vrindavan kitchen', layout: 'standard', width: 600, height: 450 },
 ];
 
 // 6 Automatic Slider images for the right column of "What We Do – Seva"
 export const WHAT_WE_DO_SLIDER_IMAGES = [
-  { id: 'wwd-01', src: POSTER_PLACEHOLDER_URL, alt: 'Fresh satvik prasad cooked in the Vrindavan kitchen', width: 900, height: 680 },
-  { id: 'wwd-02', src: POSTER_PLACEHOLDER_URL, alt: 'Volunteers serving warm meals along the Yamuna ghats', width: 900, height: 680 },
-  { id: 'wwd-03', src: POSTER_PLACEHOLDER_URL, alt: 'New shirts and garments prepared for children of Braj', width: 900, height: 680 },
-  { id: 'wwd-04', src: POSTER_PLACEHOLDER_URL, alt: 'Caring visits with elderly residents in Vrindavan lanes', width: 900, height: 680 },
-  { id: 'wwd-05', src: POSTER_PLACEHOLDER_URL, alt: 'Morning Gau seva before the start of the day', width: 900, height: 680 },
-  { id: 'wwd-06', src: POSTER_PLACEHOLDER_URL, alt: 'Lamps lit at dusk in the Vrindavan seva courtyard', width: 900, height: 680 },
+  { id: 'wwd-01', src: 'https://pub-a6172406c2584d22816331e795468127.r2.dev/images/1.jpeg', alt: 'Fresh satvik prasad cooked in the Vrindavan kitchen', width: 900, height: 680 },
+  { id: 'wwd-02', src: 'https://pub-a6172406c2584d22816331e795468127.r2.dev/blogs/WhatsApp%20Image%202026-12-16%20at%209.11.11%20PM.jpeg', alt: 'Volunteers serving warm meals along the Yamuna ghats', width: 900, height: 680 },
+  { id: 'wwd-03', src: 'https://pub-a6172406c2584d22816331e795468127.r2.dev/blogs/WhatsApp%20Image%202026-12-16%20at%209.12.19%20PM.jpeg', alt: 'New shirts and garments prepared for children of Braj', width: 900, height: 680 },
+  { id: 'wwd-04', src: 'https://pub-a6172406c2584d22816331e795468127.r2.dev/blogs/WhatsApp%20Image%202026-12-16%20at%209.13.41%20PM.jpeg', alt: 'Caring visits with elderly residents in Vrindavan lanes', width: 900, height: 680 },
+  { id: 'wwd-05', src: 'https://pub-a6172406c2584d22816331e795468127.r2.dev/blogs/WhatsApp%20Image%202026-12-16%20at%209.14.17%20PM.jpeg', alt: 'Morning Gau seva before the start of the day', width: 900, height: 680 },
+  { id: 'wwd-06', src: 'https://pub-a6172406c2584d22816331e795468127.r2.dev/blogs/WhatsApp%20Image%202026-12-16%20at%209.15.40%20PM.jpeg', alt: 'Lamps lit at dusk in the Vrindavan seva courtyard', width: 900, height: 680 },
 ];
 
 export const TRUST_INTRO_IMAGE = {
-  src: POSTER_PLACEHOLDER_URL,
+  src: 'https://pub-a6172406c2584d22816331e795468127.r2.dev/blogs/WhatsApp%20Image%202026-12-16%20at%209.15.04%20PM.jpeg',
   alt: 'Shri Thakur Nagri Trust volunteers serving families in Vrindavan',
   width: 900,
   height: 700,
@@ -103,7 +104,7 @@ export const TRUST_INTRO_IMAGE = {
 export const ABOUT_SLIDER_IMAGES = [
   {
     id: 'about-slide-1',
-    src: POSTER_PLACEHOLDER_URL,
+    src: 'https://pub-a6172406c2584d22816331e795468127.r2.dev/images/1.jpeg',
     alt: 'Serving hot prasad along the sacred ghats of Vrindavan',
     caption: 'Daily prasad outreach along the ghats and lanes of Vrindavan',
     width: 1200,
@@ -111,7 +112,7 @@ export const ABOUT_SLIDER_IMAGES = [
   },
   {
     id: 'about-slide-2',
-    src: POSTER_PLACEHOLDER_URL,
+    src: 'https://pub-a6172406c2584d22816331e795468127.r2.dev/images/3.jpeg',
     alt: 'Handing new clothes to children before the school term',
     caption: 'Vastra Seva bringing comfort and dignity to young children',
     width: 1200,

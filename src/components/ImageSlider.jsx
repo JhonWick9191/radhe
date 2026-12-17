@@ -32,7 +32,10 @@ export default function ImageSlider({
     touchStartX.current = null;
   };
 
-  const currentSlide = images[currentIndex];
+  const visibleSlides = [
+    images[currentIndex],
+    images[(currentIndex + 1) % total],
+  ];
 
   return (
     <div
@@ -44,32 +47,31 @@ export default function ImageSlider({
       onTouchEnd={handleTouchEnd}
     >
       <div className="image-slider-stage">
-        {images.map((item, idx) => (
-          <div
-            key={item.id}
-            className={`image-slider-slide${idx === currentIndex ? ' is-active' : ''}`}
-            aria-hidden={idx !== currentIndex}
+        {visibleSlides.map((item, idx) => (
+          <figure
+            key={`${item.id}-${idx}`}
+            className={`image-slider-card${idx === 1 ? ' image-slider-card--second' : ''}`}
           >
-            <img
-              src={item.src}
-              alt={item.alt}
-              width={item.width}
-              height={item.height}
-              loading="lazy"
-              className="image-slider-img"
-            />
-          </div>
+            <div className="image-slider-media">
+              <img
+                src={item.src}
+                alt={item.alt}
+                width={item.width}
+                height={item.height}
+                loading="lazy"
+                className="image-slider-img"
+              />
+            </div>
+            {item.caption && (
+              <figcaption className="image-slider-card-caption">
+                {item.caption}
+              </figcaption>
+            )}
+          </figure>
         ))}
       </div>
 
       <div className="image-slider-bar">
-        <p className="image-slider-caption">
-          <span className="image-slider-count">
-            {currentIndex + 1} / {total}
-          </span>
-          {currentSlide.caption && <span>{currentSlide.caption}</span>}
-        </p>
-
         <div className="image-slider-controls">
           <button
             type="button"
@@ -77,7 +79,7 @@ export default function ImageSlider({
             onClick={showPrev}
             aria-label="Previous slider image"
           >
-            Previous
+            &lt;
           </button>
           <button
             type="button"
@@ -85,7 +87,7 @@ export default function ImageSlider({
             onClick={showNext}
             aria-label="Next slider image"
           >
-            Next
+            &gt;
           </button>
         </div>
       </div>

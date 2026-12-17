@@ -1,4 +1,3 @@
-import AutoImageSlider from '../components/AutoImageSlider';
 import Button from '../components/Button';
 import HeroCarousel from '../components/HeroCarousel';
 import ImageSlider from '../components/ImageSlider';
@@ -38,7 +37,14 @@ export default function HomePage() {
             </div>
 
             <div className="what-we-do-slider">
-              <AutoImageSlider />
+              <img
+                src="https://pub-a6172406c2584d22816331e795468127.r2.dev/blogs/WhatsApp%20Image%202026-12-16%20at%209.15.40%20PM.jpeg"
+                alt="Lamps lit at dusk in the Vrindavan seva courtyard"
+                width={900}
+                height={680}
+                loading="lazy"
+                className="what-we-do-img"
+              />
             </div>
           </div>
 
