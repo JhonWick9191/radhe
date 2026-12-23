@@ -45,7 +45,8 @@ export default function ContactPage() {
               </div>
               <div className="contact-dl-item">
                 <dt>Phone</dt>
-                <dd>{SITE_INFO.phone}</dd>
+               <dd> +91 9212289833 </dd>
+              <dd> +91 9311264203</dd>
               </div>
               <div className="contact-dl-item">
                 <dt>Email</dt>
