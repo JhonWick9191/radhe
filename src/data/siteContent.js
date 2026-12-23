@@ -8,7 +8,7 @@ export const SITE_INFO = {
   domain: 'https://shrithakurnagritrust.org',
   address: 'Seva Kutir Lane, Near Parikrama Marg, Vrindavan, Mathura, Uttar Pradesh 281121, India',
   phone: '+91 98000 00000 (Placeholder)',
-  email: 'seva@shrithakurnagritrust.org',
+  email: 'Info@shrithakurnagri.org',
   timings: 'Daily Seva Hours: 6:00 AM – 8:30 PM IST',
   copyright: '© 2026 Shri Thakur Nagri Trust, Vrindavan. All rights reserved.',
 };
