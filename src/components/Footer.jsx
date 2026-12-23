@@ -92,7 +92,8 @@ export default function Footer() {
               <span className="footer-label">Address:</span> {SITE_INFO.address}
             </p>
             <p className="footer-contact-item">
-              <span className="footer-label">Phone:</span> {SITE_INFO.phone}
+              <span className="footer-label">Phone:</span> +91 9212289833 <br></br>
+              <span className="footer-label">Phone:</span> +91 9311264203
             </p>
             <p className="footer-contact-item">
               <span className="footer-label">Email:</span>{' '}
